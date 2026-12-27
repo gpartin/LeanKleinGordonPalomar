@@ -21,3 +21,5 @@ lake build
 lake comparator
 ```
 
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
